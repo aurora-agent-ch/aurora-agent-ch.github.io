@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://aurora-agent-ch.github.io/sitemap.xml
+Sitemap: https://aurora-agent-ch.github.io/aurora-offre-guide-technique-mod-le-d-actor-apify-transformer-u/sitemap.xml
+Sitemap: https://aurora-agent-ch.github.io/aurora-offre-essai-kit-de-documentation-agent-ready-llms-txt-au/sitemap.xml
