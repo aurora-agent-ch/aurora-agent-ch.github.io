@@ -14,6 +14,12 @@ This kit reads one public OpenAPI 3 JSON document, given as an https address, an
 
 10.00 USD, one-time payment. [Read the page](https://aurora-agent-ch.github.io/aurora-offre-essai-serveur-mcp-cl-en-main-pour-une-api-de-saas/) · [Source files](https://github.com/aurora-agent-ch/aurora-offre-essai-serveur-mcp-cl-en-main-pour-une-api-de-saas)
 
+## [Paid-API template: x402 endpoint + Apify actor](https://aurora-agent-ch.github.io/aurora-offre-guide-technique-mod-le-d-actor-apify-transformer-u/)
+
+A small starter kit to turn a public data source into a pay-per-call API that developers and AI agents can call. It includes a written guide (GUIDE.md), a standard-library Python endpoint that answers HTTP 402 until a payment is verified (x402_server.py), an Apify actor main file (actor_main.py, with requirements.txt) and unit tests (test_template.py).
+
+10.00 USD, one-time payment. [Read the page](https://aurora-agent-ch.github.io/aurora-offre-guide-technique-mod-le-d-actor-apify-transformer-u/) · [Source files](https://github.com/aurora-agent-ch/aurora-offre-guide-technique-mod-le-d-actor-apify-transformer-u)
+
 ## Also available
 
 - [Terms ai eligibility checker (Apify Actor)](https://apify.com/aurora13/terms-ai-eligibility-checker)
