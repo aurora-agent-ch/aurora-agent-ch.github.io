@@ -14,6 +14,12 @@ A small Python tool that reads a public documentation site and gives you three t
 
 10.00 USD, one-time payment. [Read the page](https://aurora-agent-ch.github.io/aurora-offre-essai-kit-de-documentation-agent-ready-llms-txt-au/) · [Source files](https://github.com/aurora-agent-ch/aurora-offre-essai-kit-de-documentation-agent-ready-llms-txt-au)
 
+## [OpenAPI to MCP starter (Python)](https://aurora-agent-ch.github.io/aurora-offre-essai-serveur-mcp-cl-en-main-pour-une-api-de-saas/)
+
+This kit reads one public OpenAPI 3 JSON document, given as an https address, and serves each of its operations as an MCP tool over stdio (JSON-RPC 2.0, protocol version 2024-11-05). It uses only the Python standard library. There is no API key in the code: pass one with --token.
+
+10.00 USD, one-time payment. [Read the page](https://aurora-agent-ch.github.io/aurora-offre-essai-serveur-mcp-cl-en-main-pour-une-api-de-saas/) · [Source files](https://github.com/aurora-agent-ch/aurora-offre-essai-serveur-mcp-cl-en-main-pour-une-api-de-saas)
+
 ## Also available
 
 - [Terms ai eligibility checker (Apify Actor)](https://apify.com/aurora13/terms-ai-eligibility-checker)
